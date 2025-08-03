@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://d3emhy7uy8oh7"]
+
+[ext_resource type="Texture2D" uid="uid://0qiekv3wultx" path="res://spikes2.png" id="1_7g3f2"]
+[ext_resource type="PackedScene" uid="uid://cec65j586mfly" path="res://hazard_area.tscn" id="2_uqyig"]
+
+[node name="Spikes" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(8, -9)
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("1_7g3f2")
+
+[node name="HazardArea" parent="." instance=ExtResource("2_uqyig")]
+position = Vector2(8, -8)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="HazardArea"]
+polygon = PackedVector2Array(-8, 8, -5, 2, -4, 2, -1, 8, -6.16008, 8)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="HazardArea"]
+position = Vector2(9, 0)
+polygon = PackedVector2Array(-8, 8, -5, 2, -4, 2, -1, 8)

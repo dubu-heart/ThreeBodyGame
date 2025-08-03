@@ -1,0 +1,20 @@
+[gd_resource type="Theme" load_steps=5 format=3 uid="uid://cq1uiji0jdvlf"]
+
+[ext_resource type="FontFile" uid="uid://cgwlp16vclobo" path="res://Gamegirl Classic Regular.ttf" id="1_h8gsf"]
+[ext_resource type="StyleBox" uid="uid://drj7pqcfv0olc" path="res://black_9slice.tres" id="1_uvo4b"]
+[ext_resource type="StyleBox" uid="uid://cav52boxqxag6" path="res://white_9slice.tres" id="2_wwk87"]
+[ext_resource type="FontFile" uid="uid://b0ueasek3xey" path="res://Ticketing.ttf" id="3_15j0p"]
+
+[resource]
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_focus_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/font_sizes/font_size = 6
+Button/fonts/font = ExtResource("1_h8gsf")
+Button/styles/focus = ExtResource("2_wwk87")
+Button/styles/hover = ExtResource("2_wwk87")
+Button/styles/normal = ExtResource("1_uvo4b")
+Button/styles/pressed = ExtResource("1_uvo4b")
+Label/font_sizes/font_size = 6
+Label/fonts/font = ExtResource("3_15j0p")

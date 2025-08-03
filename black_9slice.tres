@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://drj7pqcfv0olc"]
+
+[ext_resource type="Texture2D" uid="uid://cggjm5td8y85w" path="res://black_9slice.png" id="1_dffuf"]
+
+[resource]
+texture = ExtResource("1_dffuf")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
